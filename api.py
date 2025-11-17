@@ -126,11 +126,11 @@ async def upload_pdf(file: UploadFile = File(...)):
         )
         
         print("--- Новий RAG-ланцюжок (PDF) створено! ---")
-        return JSONResponse(status_code=200, content={"message": f"Файл '{file.filename}' успішно проіндексовано."})
+        return JSONResponse(status_code=200, content={"message": f"File '{file.filename}' successfully indexed."})
 
     except Exception as e:
         print(f"Помилка при обробці PDF: {e}")
-        return JSONResponse(status_code=500, content={"message": f"Помилка при обробці файлу: {e}"})
+        return JSONResponse(status_code=500, content={"message": f"Error processing file: {e}"})
 
 # Ендпоінти 
 @app.get("/")
