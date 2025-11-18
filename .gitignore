@@ -1,12 +1,19 @@
 .env
-
-venv/
+service_account_key.json
 
 __pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.venv/
+env/
 
 chroma_db_pdf/
 chroma_db/
+old_version(web)/
+
+.vscode/
+.idea/
 
 *.pdf
-
-old_version(web)/
